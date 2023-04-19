@@ -1,0 +1,21 @@
+#openGauss沙箱实验问答题
+
+Question1: openGauss的官网地址是什么？向openGauss社区贡献前，如何签署CLA？
+
+Question2: 向openGauss社区下的仓库中提交PR的完整过程是怎样的？
+
+Question3: openGauss的四大特性是什么？主要应用场景有哪些？
+
+Question4: 编写命令，连接ip地址为192.168.11.11，监听端口号为5455的openGauss数据库。
+
+Question5: 编写SQL命令，实现在openGauss中创建新数据库的功能。
+
+Question6: 编写SQL命令，在openGauss中创建名为exam_test的具有两列属性的表结构。
+
+Question7: 编写SQL命令，在Q6中创建的表结构上创建索引。
+
+Question8: 编写SQL命令，删除Q7中创建的索引。
+
+Question9: 编写SQL命令，删除Q6中创建的表。
+
+Question10: 编写SQL命令，删除Q5中创建的数据库。
